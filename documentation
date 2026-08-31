@@ -1,0 +1,103 @@
+1. Introduction
+
+Passwords are one of the most common methods used to protect user accounts and systems. 
+Weak or easily guessable passwords can create serious security risks.
+As part of my Codevedx Cyber Security Internship, I studied password security and performed password-cracking analysis
+in an authorized and controlled environment. The task helped me understand how weak passwords can be identified and why strong password practices are important.
+
+2. Objective
+The main objectives of this task were:
+
+To understand the importance of password security.
+To learn about different types of passwords and password attacks.
+To understand how weak passwords can be compromised.
+To study password hashing and authentication.
+To analyze password strength.
+To learn methods for creating secure passwords.
+To understand how organizations can protect user credentials.
+  
+3. Tools and Technologies Used
+Python: Used for basic scripting and password-related analysis.
+Hashing Algorithms: Studied algorithms such as MD5, SHA-1, and SHA-256 to understand password hashing.
+Password Cracking Tools: Studied password-cracking concepts and tools in an authorized laboratory environment.
+
+4. Password Security
+Password security refers to protecting passwords from unauthorized access.
+A strong password should generally:
+
+Be long and difficult to guess.
+Use a combination of different character types.
+Avoid common words and personal information.
+Be unique for every account.
+Not be shared with other people.
+Be protected using secure authentication practices.
+  
+5. Password Attacks
+During the study, different password attack techniques were analyzed.
+Brute Force Attack
+A brute-force attack attempts different combinations until the correct password is found. 
+Longer and more complex passwords make brute-force attacks significantly more difficult.
+  
+Dictionary Attack
+A dictionary attack uses a list of commonly used words and passwords to attempt authentication. 
+Passwords based on common words are more vulnerable to this type of attack.
+  
+Password Guessing
+Attackers may attempt to guess passwords using publicly available or easily predictable information such as names, birthdays,
+usernames, or common patterns.
+
+6. Password Hashing
+Password hashing converts a password into a fixed-length value called a hash.
+Instead of storing passwords directly, applications should store passwords using appropriate password-hashing mechanisms.
+Common hashing algorithms studied during this task included:
+MD5
+SHA-1
+SHA-256
+However, general-purpose hashes such as MD5 and SHA-1 are not recommended for storing passwords because they are designed to be fast. Modern applications should use dedicated password-hashing algorithms such as Argon2, bcrypt, or scrypt with appropriate configuration.
+
+7. Password Cracking Analysis
+Password-cracking analysis was performed in a controlled and authorized environment for educational purposes.
+The purpose was to understand how password strength affects security. Weak passwords were found to be easier to guess or recover,
+while longer and more complex passwords provided better resistance against common attacks.
+The analysis demonstrated the importance of using strong passwords and secure password-storage mechanisms.
+
+8. Observations
+The following observations were made during the task:
+
+Short passwords are easier to guess.
+Common passwords are vulnerable to dictionary-based attacks.
+Reusing the same password across multiple accounts increases security risks.
+Passwords should never be stored in plain text.
+Secure password-hashing algorithms should be used.
+Multi-factor authentication provides an additional layer of protection.
+  
+9. Security Recommendations
+The following security practices are recommended:
+
+Use long and unique passwords.
+Avoid common passwords and predictable patterns.
+Never store passwords in plain text.
+Use secure password-hashing algorithms such as Argon2, bcrypt, or scrypt.
+Use a unique password for every account.
+Enable Multi-Factor Authentication (MFA).
+Implement account lockout or rate-limiting mechanisms where appropriate.
+Regularly review authentication security.
+Use a trusted password manager to manage unique passwords.
+  
+10. Ethical Considerations
+Password-cracking activities should only be performed on systems, accounts, or password data for which explicit authorization 
+has been obtained.
+The activities performed during this internship were intended for educational and defensive cybersecurity purposes. 
+Unauthorized attempts to obtain or crack passwords may violate laws and organizational policies.
+
+11. Conclusion
+This task helped me understand the importance of password security and the risks associated with weak passwords. 
+I learned about common password attacks, password hashing, password strength, and methods used to protect user credentials.
+The task also provided an understanding of how organizations can improve authentication security through strong passwords,
+secure password storage, rate limiting, and Multi-Factor Authentication.
+
+12. References
+OWASP Authentication Cheat Sheet
+OWASP Password Storage Cheat Sheet
+NIST Digital Identity Guidelines
+Python Documentation
